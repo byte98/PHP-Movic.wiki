@@ -3,7 +3,8 @@ This page describes contents of `CONFIG.YAML` file, which can be found at root d
 | Content                                             |
 |-----------------------------------------------------|
 | [1. General configuration](#general-configuration)  |
-| [2. Database configuration](#database-configuration)|
+| [2. Logging configuration](#logging-configuration)  |
+| [3. Database configuration](#database-configuration)|
 
 # General configuration
 This part contains configuration which is general for whole application.
@@ -14,6 +15,44 @@ Parameters:
 - `<format>`: Format string.    
 
 Sets format of date and time used across whole application. For format string options, see [date format](https://github.com/byte98/PHP-Movic/wiki/Date-format) wiki page.
+
+# Logging configuration
+Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
+
+## LogLevel
+Syntax: `LogLevel: <level>`    
+Parameters:    
+- `<level>`: Level of log.    
+
+Sets minimal level of log, which will be actually logged. Allowed log values:
+- `LOW`
+- `BASE`
+- `INFO`
+- `SUCCESS`
+- `WARNING`
+- `ERROR`
+- `CRITICAL`
+
+## LogDir
+Syntax: `LogDir: "<path>"`    
+Parameters:    
+- `<path>`: Path to directory.  
+
+Sets path to directory, to which all logs will be created.
+
+## LogStdout
+Syntax: `LogStdout: "<stdout>"`    
+Parameters:    
+- `<stdout>`: Boolean (`True` or `False`)    
+
+Sets flag, whether logs should be printed also to standard output.
+
+## LogFormat
+Syntax: `LogFormat: "<format>"`    
+Parameters:    
+- `<format>`: Format string      
+
+Sets format of each log. Specification of format string can be found at [log format](https://github.com/byte98/PHP-Movic/wiki/Log-format) wiki page.
 
 # Database configuration
 This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
