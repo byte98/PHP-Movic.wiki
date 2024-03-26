@@ -1,4 +1,4 @@
-This page is dedicated to format of date used in PHP-Movic. PHP-Movic date and time utilities works only with simplified syntax. If you want use any more advanced formatting, you can always use default [PHP date and time format](https://www.php.net/manual/en/datetime.format.php). However in [configuration](https://github.com/byte98/PHP-Movic/wiki/Configuration), only PHP-Movice date format is allowed.
+This page is dedicated to format of date used in PHP-Movic. PHP-Movic date and time utilities works only with simplified syntax. If you want use any more advanced formatting, you can always use default [PHP date and time format](https://www.php.net/manual/en/datetime.format.php). However in [configuration](https://github.com/byte98/PHP-Movic/wiki/Configuration), only PHP-Movic date format is allowed.
 
 | Content                            |
 |------------------------------------|
