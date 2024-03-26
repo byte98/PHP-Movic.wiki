@@ -40,7 +40,7 @@ PHP-Movic does not work with any kind of format which would need any translation
 For following examples is used following date: 1st January 2023.
 | Symbol | Explanation                         | Example |
 |--------|-------------------------------------|---------|
-| `d`    | Day in month                        | 1       |
+| `d`    | Day in month (1 to 31)              | 1       |
 | `0d`   | Zero padded day in month            | 01      |
 | `m`    | Number of month, where 1 is January | 1       |
 | `0m`   | Zero padded number of month         | 01      |
