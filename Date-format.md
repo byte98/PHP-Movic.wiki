@@ -1,4 +1,4 @@
-This page is dedicated to format of date used in PHP-Movic. PHP-Movic date and time utilities works only with simplified syntax. If you want use any more advanced formatting, you can always use default [PHP date and time format](https://www.php.net/manual/en/datetime.format.php).
+This page is dedicated to format of date used in PHP-Movic. PHP-Movic date and time utilities works only with simplified syntax. If you want use any more advanced formatting, you can always use default [PHP date and time format](https://www.php.net/manual/en/datetime.format.php). However in [configuration](https://github.com/byte98/PHP-Movic/wiki/Configuration), only PHP-Movice date format is allowed.
 
 | Content                            |
 |------------------------------------|
@@ -33,7 +33,7 @@ For any of following examples, let's assume time 07:09:03.5 in the morning.
 | `U`    | Milliseconds                        | 5       |
 | `0U`   | Zero padded milliseconds            | 5000    |
 | `LP`   | Lower cased name of period          | am      |
-| `UP`   | Upper cased name of period          | AM      |
+| `CP`   | Upper cased name of period          | AM      |
 
 # Date symbols
 PHP-Movic does not work with any kind of format which would need any translation. So, any format works only with numeric values. This means, that PHP-Movic date formats does not support day of week (Friday, etc.) or names of months (June, etc.).    
