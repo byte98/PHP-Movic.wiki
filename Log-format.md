@@ -20,3 +20,6 @@ Data symbols contains some information connected with log. List of symbols is fo
 - `TIME`:    Represents time of log creation
 - `LEVEL`:   Represents level of log
 - `MESSAGE`: Represents message of log
+
+# Format symbols
+Format symbols affects appearance of logs. This is mostly designed for [logging to standard output](https://github.com/byte98/PHP-Movic/wiki/Configuration#LogStdout). If you want to format only standard output, look at [configuration](https://github.com/byte98/PHP-Movic/wiki/Configuration#LogUseFormat) wiki page.
