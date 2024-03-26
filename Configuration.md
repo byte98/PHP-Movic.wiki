@@ -1,5 +1,5 @@
 # Configuration
-This page describes contents of `CONFIG.YAML` file, which can be found at root directory of PHP-Movic.
+This page describes contents of `CONFIG.YAML` file, which can be found at root directory of PHP-Movic. Generally, there is no order of those settings. So, you can rearrange them in your way.
 
 | Content                                             |
 |-----------------------------------------------------|
