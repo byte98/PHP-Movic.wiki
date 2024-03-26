@@ -43,4 +43,4 @@ Style symbols uses general syntax:
 
 ## Reset symbol
 Reset symbols resets all currently set formatting and sets everything to system defaults.    
-Syntax: `%RESET%`
+Syntax: `%FR%`
