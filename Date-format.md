@@ -1,0 +1,1 @@
+This page is dedicated to format of date used in PHP-Movic.
