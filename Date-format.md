@@ -31,7 +31,7 @@ For any of following examples, let's assume time 07:09:03.5 in the morning.
 | `S`    | Seconds                             | 3       |
 | `0S`   | Zero padded seconds                 | 03      |
 | `U`    | Milliseconds                        | 5       |
-| `0U`   | Zero padded milliseconds            | 50      |
+| `0U`   | Zero padded milliseconds            | 5000    |
 | `LP`   | Lower cased name of period          | am      |
 | `UP`   | Upper cased name of period          | AM      |
 
