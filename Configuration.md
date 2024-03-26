@@ -43,7 +43,7 @@ Sets path to directory, to which all logs will be created.
 ## LogStdout
 Syntax: `LogStdout: <stdout>`    
 Parameters:    
-- `<stdout>`: Boolean (`True` or `False`)    
+- `<stdout>`: Boolean (`True` for logging to standard output, `False` for otherwise)    
 
 Sets flag, whether logs should be printed also to standard output.
 
@@ -53,6 +53,13 @@ Parameters:
 - `<format>`: Format string      
 
 Sets format of each log. Specification of format string can be found at [log format](https://github.com/byte98/PHP-Movic/wiki/Log-format) wiki page.
+
+## LogUseFormat
+Syntax: `LogUseFormat: <use>`    
+Parameters:    
+- `<use>`: Boolean(`True` for using whole [log format](https://github.com/byte98/PHP-Movic/wiki/Configuration#LogFormat) with [format symbols](https://github.com/byte98/PHP-Movic/wiki/Log-format#format-symbols) when logging to file, `False` for otherwise)
+
+Flag, whether any of [format symbols](https://github.com/byte98/PHP-Movic/wiki/Log-format#format-symbols) will be used when logging to file.
 
 # Database configuration
 This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
