@@ -5,7 +5,7 @@ This page describes contents of `CONFIG.YAML` file, which can be found at root d
 | [1. Database configuration](#database-configuration)|
 
 # Database configuration
-This part is dedicated to configuration of database.
+This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
 
 ## DatabaseHost
 Syntax: `DatabaseHost: "<hostname>"`    
