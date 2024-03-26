@@ -16,6 +16,13 @@ Parameters:
 
 Sets format of date and time used across whole application. For format string options, see [date format](https://github.com/byte98/PHP-Movic/wiki/Date-format) wiki page.
 
+## PHPErrors
+Syntax: `PHPErrors: <value>`    
+Parameters:    
+- `<value>`: Boolean value(`True` or `False`).    
+
+Sets flag, whether PHP errors should be emitted (`True`) or not (`False`).
+
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
 
