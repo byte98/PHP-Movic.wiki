@@ -2,7 +2,18 @@ This page describes contents of `CONFIG.YAML` file, which can be found at root d
 
 | Content                                             |
 |-----------------------------------------------------|
-| [1. Database configuration](#database-configuration)|
+| [1. General configuration](#general-configuration)  |
+| [2. Database configuration](#database-configuration)|
+
+# General configuration
+This part contains configuration which is general for whole application.
+
+## DateFormat    
+Syntax: `DateFormat: "<format>"`    
+Parameters:    
+- `<format>`: Format string.    
+
+Sets format of date and time used across whole application. For format string options, see [date format](https://github.com/byte98/PHP-Movic/wiki/Date-format) wiki page.
 
 # Database configuration
 This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
