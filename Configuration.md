@@ -41,7 +41,7 @@ Parameters:
 Sets path to directory, to which all logs will be created.
 
 ## LogStdout
-Syntax: `LogStdout: "<stdout>"`    
+Syntax: `LogStdout: <stdout>`    
 Parameters:    
 - `<stdout>`: Boolean (`True` or `False`)    
 
