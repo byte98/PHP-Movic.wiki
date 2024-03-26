@@ -1,37 +1,36 @@
-# Configuration
 This page describes contents of `CONFIG.YAML` file, which can be found at root directory of PHP-Movic. Generally, there is no order of those settings. So, you can rearrange them in your way.
 
 | Content                                             |
 |-----------------------------------------------------|
 | [1. Database configuration](#database-configuration)|
 
-## Database configuration
+# Database configuration
 This part is dedicated to configuration of database.
 
-### DatabaseHost
+## DatabaseHost
 Syntax: `DatabaseHost: "<hostname>"`    
 Parameters:    
 - `<hostname>`: Name or IP address.    
 
 Sets name or address of machine with running database service. To this machine will application connect for executing database queries.
 
-### DatabaseName    
+## DatabaseName    
 Syntax: `DatabaseName: "<database>"`    
 Parameters:    
 - `<database>`: Name of database.
 
 Sets name of database on database server which will be used by application and to which application will connect to.
 
-### DatabaseUser    
+## DatabaseUser    
 Syntax: `DatabaseUser: "<user>"`    
 Parameters:    
 - `<user>`: Name of user.
 
 Sets name of user used to connect to the database. When configuring this setting, please keep in mind, that this user needs permission to actually perform queries.
 
-### DatabasePassword    
+## DatabasePassword    
 Syntax: `DatabasePassword: "<password>"`    
 Parameters:    
 - `<password>`: Password in plain text.
 
-Sets password of [user](#databaseuser) used for connecting to the database.
+Sets password of [database user](#databaseuser) used for connecting to the database.
