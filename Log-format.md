@@ -6,7 +6,7 @@ Log format is string containing special characters to describe format of log.
 |[3. Format symbols](#format-symbols)    |
 |[    3.1 Color symbols](#color-symbols) |
 |[    3.2 Style symbols](#style-symbols) |
-|[    3.2 Reset symbol](#reset-symbols)  |
+|[    3.2 Reset symbol](#reset-symbol)   |
 
 # General syntax
 Syntax of log format string is based on general PHP-Movic syntax:    
