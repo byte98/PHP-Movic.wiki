@@ -26,6 +26,12 @@ Sets flag, whether PHP errors should be emitted (`True`) or not (`False`).
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
 
+## LogsAllowed
+Syntax: `LogsAllowed: <allowed>`    
+- `<allowed>`: Boolean (`True` or `False`).    
+
+Sets flag, whether application should create logs (`True`) or not (`False`). 
+
 ## LogLevel
 Syntax: `LogLevel: <level>`    
 Parameters:    
