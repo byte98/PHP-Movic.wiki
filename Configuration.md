@@ -75,6 +75,7 @@ LogLevelFormat:
      <level>: "<format>"
      <level>: "<format>"
      <level>: "<format>"
+     ...
 ```    
 Parameters:    
 - `<level>`: Any valid level of log
