@@ -68,6 +68,27 @@ Parameters:
 
 Flag, whether any of [format symbols](https://github.com/byte98/PHP-Movic/wiki/Log-format#format-symbols) will be used when logging to file.
 
+## LogLevelFormat
+Syntax:    
+```
+LogLevelFormat:    
+     <level>: "<format>"
+     <level>: "<format>"
+     <level>: "<format>"
+```    
+Parameters:    
+- `<level>`: Any valid level of log
+- `<format>`: Format of log    
+
+Sets format of log for each level of log. As `<format>`, valid [log format](https://github.com/byte98/PHP-Movic/wiki/Log-format) is expected. For log level, any of following is valid:    
+- `LOW`
+- `BASE`
+- `INFO`
+- `SUCCESS`
+- `WARNING`
+- `ERROR`
+- `CRITICAL`
+
 # Database configuration
 This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
 
