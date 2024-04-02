@@ -96,6 +96,13 @@ Sets format of log for each level of log. As `<format>`, valid [log format](http
 - `ERROR`
 - `CRITICAL`
 
+## LogConsole
+Syntax: `LogConsole: <console>`    
+Parameters:    
+- `<console>`: Boolean (`True` or `False`)
+
+Sets flag, whether logging should be done also to web browsers console. If set to `True`, application will generate `<script>` tags in which logging to console will be performed. Format of log is same as defined in other cases. This setting is also affected by [file log format](https://github.com/byte98/PHP-Movic/wiki/Configuration#LogUseFormat).
+
 # Database configuration
 This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
 
