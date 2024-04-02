@@ -5,6 +5,7 @@ This page describes contents of `CONFIG.YAML` file, which can be found at root d
 | [1. General configuration](#general-configuration)  |
 | [2. Logging configuration](#logging-configuration)  |
 | [3. Database configuration](#database-configuration)|
+| [4. Routing configuration](#routing-configuration)  |
 
 # General configuration
 This part contains configuration which is general for whole application.
@@ -133,3 +134,27 @@ Parameters:
 - `<password>`: Password in plain text.
 
 Sets password of [database user](#databaseuser) used for connecting to the database.
+
+# Routing configuration
+This section describes configuration of router.
+
+## ControllerNamespace
+Syntax: `ControllerNamespace: "<namespace>"`    
+Parameters:    
+- `<namespace>`: Name of namespace.
+
+Sets name of default namespace for all controllers.
+
+## Routes
+Syntax:
+```
+Routes:
+    "<path>": "<controller>"
+    "<path>": "<controller>"
+    "<path>": "<controller>"
+    ...
+```      
+Parameters:    
+- `<path>`: Path of request.
+- `<controller>`: Name of controller class.
+
