@@ -183,7 +183,7 @@ Examples of route with placeholders:
 - `/home/%USER::INTEGER%/detail/%TITLE::TEXT%`
     - this will match following request path: `/home/1989/detail/history`; this will set `USER` to `1989` and `TITLE` to `history`
     - this will NOT match following request path: `/home/usr/detail/history`, because `usr` cannot be converted to integer
-- `/main/customer/%ID::INTEGER/order/%ORDER::STRING%/
+- `/main/customer/%ID::INTEGER/order/%ORDER::STRING%/`
     - this will match following request path: `/main/customer/1918/order/%order::string%`; this will set `ID` to 1918
     - this will NOT match following request path: `/main/customer/1918/order/al18810858dfd`; part of path `%ORDER::STRING%` is not valid placeholder, so to match this path, exact (except case sensitivity) request must be sent
 
