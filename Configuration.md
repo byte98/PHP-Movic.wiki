@@ -158,3 +158,29 @@ Parameters:
 - `<path>`: Path of request.
 - `<controller>`: Name of controller class.
 
+Assigns `path` of request to `controller`. Path consists only of path to resource(for example: path of URI `https://mydomain.com/user/1258/detail?edit=true&encryptionKey=alpha#name` is `/user/1258/detail`). Path matching is not case sensitive, so path `/user/detail` is the same as `/USER/DETAIL`. Any of `controller` is expected to be class in [configured namespace](#controllernamespace) and to implement interface `PHPMovic\Controller\Controller`.
+Examples of routes:    
+- `/`
+- `/home/dirs/`
+- `/flags/countries/europe/`
+- ...
+
+### Path syntax
+Syntax of the `path` from [routes](#routes) configuration can be extended by placeholders. Placeholder is part of `path` which expects any kind of data. Syntax of placeholder is following:    
+`%<NAME>::<TYPE>%`   
+Parameters:    
+- `<NAME>`: Name of placeholder.
+- `<TYPE>`: Data type of placeholder.   
+ 
+Placeholders are NOT case sensitive, so placeholder `/edit/%EDIT::BOOL%` will match both `/edit/true` and `/EDIT/TRUE`. But there is one exception: values are not converted (it remains same case as in request).
+If set correctly, router tries to match data type of `path` and then send value of placeholder (as `NAME` in request data) to correct controller. Data type of placeholder can be any of following:
+- `BOOL` for any boolean value (this will match both `true` and `false`)
+- `INTEGER` for any integer number
+- `NUMBER` for any number (including integer or any decimal number)
+- `TEXT` for any text (string)
+
+Example of route with placeholders:    
+- `/home/%USER::INTEGER%/detail/%TITLE::TEXT%`
+    - this will match following request path: `/home/1989/detail/history` and sets `USER` to `1989` and `TITLE` to `history`
+    - this will NOT match following request path: `/home/usr/detail/history`, because `usr` cannot be converted to integer
+
