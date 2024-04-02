@@ -29,7 +29,7 @@ Format symbols affects appearance of logs. This is mostly designed for [logging 
 ## Color symbols
 Color symbols enables coloring of output. General syntax is following:    
 `%CB[<COLOR>]%` for background color, or    
-`%CF[<COLOR>]%` for background color.    
+`%CF[<COLOR>]%` for foreground color.    
 Where `<COLOR>` can be any of following: `BLACK`, `GRAY`, `WHITE`, `RED`, `GREEN`, `BLUE`, `CYAN`, `MAGENTA`or `YELLOW`.
 
 ## Style symbols
