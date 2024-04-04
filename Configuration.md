@@ -37,7 +37,8 @@ Syntax: `ContentNamespace: "<namespace>"`
 Parameters:    
 - `<namespace>`: Name of namespace.    
 
-Sets name of namespace, where content can be found. All classes in `/CONTENT` folder are expected to be in this namespace.
+Sets name of namespace, where content can be found. All classes in `/CONTENT` folder are expected to be in this namespace. For example, if this setting is set to `MyApp`, then class `MyApp\Controller\HomePageController` is expected to be in file `/CONTENT/CONTROLLER/HOMEPAGECONTROLLER.PHP`.    
+Note: This setting is case insensitive. So class from example (`HomePageController`) can be also in folder `/CONTENT/controller/homepagecontroller.php` or `/CONTENT/Controller/HomePageController.php`. 
 
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
@@ -193,5 +194,25 @@ Examples of route with placeholders:
     - this will NOT match following request path: `/home/usr/detail/history`, because `usr` cannot be converted to integer
 - `/main/customer/%ID::INTEGER/order/%ORDER::STRING%/`
     - this will match following request path: `/main/customer/1918/order/%order::string%`; this will set `ID` to 1918
-    - this will NOT match following request path: `/main/customer/1918/order/al18810858dfd`; part of path `%ORDER::STRING%` is not valid placeholder, so to match this path, exact (except case sensitivity) request must be sent
+    - this will NOT match following request path: `/main/customer/1918/order/al18810858dfd`; part of path `%ORDER::STRING%` is not valid placeholder, so to match this path, exact (except case sensitivity) request must be sent.
 
+## StaticRoutes
+Syntax:
+```
+StaticRoutes:
+    "<request>": "<path>"
+    "<request>": "<path>"
+    "<request>": "<path>"
+    ...
+```      
+Parameters:    
+- `<request>`: Path of request.
+- `<path>`: Path to resource.    
+
+Sets paths for static resources, where `<request>` is part of URL with requested resource, and `<path>` is path within `/CONTENT` folder.. This setting does not allow placeholders and is also case insensitive.    
+Example:    
+```
+StaticRoutes:
+    "/static/css": "/STYLES"
+```  
+This route will be handled by any request in following format: `/static/css/filename.css`, where `filename.css` can be any valid string. This route expects file `filename.css` to be located at `/CONTENT/STYLES/filename.css`.
