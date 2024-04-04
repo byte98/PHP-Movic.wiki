@@ -24,6 +24,13 @@ Parameters:
 
 Sets flag, whether PHP errors should be emitted (`True`) or not (`False`).
 
+## ContentNamespace
+Syntax: `ContentNamespace: <namespace>`    
+Parameters:    
+- `<namespace>`: Name of namespace.    
+
+Sets name of namespace, where content can be found. All classes in `/CONTENT` folder are expected to be in this namespace.
+
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
 
@@ -137,13 +144,6 @@ Sets password of [database user](#databaseuser) used for connecting to the datab
 
 # Routing configuration
 This section describes configuration of router.
-
-## ControllerNamespace
-Syntax: `ControllerNamespace: "<namespace>"`    
-Parameters:    
-- `<namespace>`: Name of namespace.
-
-Sets name of default namespace for all controllers.
 
 ## Routes
 Syntax:
