@@ -17,6 +17,14 @@ Parameters:
 
 Sets format of date and time used across whole application. For format string options, see [date format](https://github.com/byte98/PHP-Movic/wiki/Date-format) wiki page.
 
+## Timezone
+Syntax: `Timezone: "<zonename>"`    
+Parameters:    
+- `<zonename>`: Name of time zone.    
+
+Sets default time zone for whole application. For supported time zones, see [PHP timezones](https://www.php.net/manual/en/timezones.php).
+
+
 ## PHPErrors
 Syntax: `PHPErrors: <value>`    
 Parameters:    
