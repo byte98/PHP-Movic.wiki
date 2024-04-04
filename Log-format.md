@@ -21,6 +21,7 @@ Until all of `X`, `Y`and `Z` are valid symbols, log format string is valid too.
 Data symbols contains some information connected with log. List of symbols is following:
 - `DATE`:    Represents date and time of log creation formatted according to the [configuration](https://github.com/byte98/PHP-Movic/wiki/Configuration#dateformat)
 - `LEVEL`:   Represents level of log
+- `PDLVL`:   Represents level of log padded to the length of longest level (all levels will have same length)
 - `MESSAGE`: Represents message of log
 
 # Format symbols
