@@ -25,7 +25,7 @@ Parameters:
 Sets flag, whether PHP errors should be emitted (`True`) or not (`False`).
 
 ## ContentNamespace
-Syntax: `ContentNamespace: <namespace>`    
+Syntax: `ContentNamespace: "<namespace>"`    
 Parameters:    
 - `<namespace>`: Name of namespace.    
 
