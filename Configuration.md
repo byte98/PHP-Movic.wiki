@@ -131,6 +131,13 @@ Sets flag, whether logging should be done also to web browsers console. If set t
 # Database configuration
 This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
 
+## DatabaseDriver
+Syntax: `DatabaseDriver: "<name>"`    
+Parameters:    
+- `<name>`: Fully qualified name of driver class.    
+
+Sets driver used to connect to the database. The `<name>` is expected to be fully qualified name of any class, which has source inside `/DRIVERS` directory.
+
 ## DatabaseHost
 Syntax: `DatabaseHost: "<hostname>"`    
 Parameters:    
