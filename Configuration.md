@@ -24,7 +24,6 @@ Parameters:
 
 Sets default time zone for whole application. For supported time zones, see [PHP timezones](https://www.php.net/manual/en/timezones.php).
 
-
 ## PHPErrors
 Syntax: `PHPErrors: <value>`    
 Parameters:    
@@ -39,6 +38,13 @@ Parameters:
 
 Sets name of namespace, where content can be found. All classes in `/CONTENT` folder are expected to be in this namespace. For example, if this setting is set to `MyApp`, then class `MyApp\Controller\HomePageController` is expected to be in file `/CONTENT/CONTROLLER/HOMEPAGECONTROLLER.PHP`.    
 Note: This setting is case insensitive. So class from example (`HomePageController`) can be also in folder `/CONTENT/controller/homepagecontroller.php` or `/CONTENT/Controller/HomePageController.php`. 
+
+## Counters
+Syntax: `Counters: <path>`    
+Parameters:    
+- `<path>`: Path to file.    
+
+Sets path to file, to which application counters will be saved. This file is supposed to be text file. If this file does not exists, new file will be created.
 
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
