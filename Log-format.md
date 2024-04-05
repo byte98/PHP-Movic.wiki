@@ -41,6 +41,8 @@ Style symbols uses general syntax:
 - `I` for _italic_ text
 - `U` for underlined text
 
+Note: This symbols works only in supported enivronments.
+
 ## Reset symbol
 Reset symbols resets all currently set formatting and sets everything to system defaults.    
 Syntax: `%FR%`
