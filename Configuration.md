@@ -61,6 +61,7 @@ Parameters:
 - `<level>`: Level of log.    
 
 Sets minimal level of log, which will be actually logged. Allowed log values:
+- `DEBUG`
 - `LOW`
 - `BASE`
 - `INFO`
@@ -111,6 +112,7 @@ Parameters:
 - `<format>`: Format of log    
 
 Sets format of log for each level of log. As `<format>`, valid [log format](https://github.com/byte98/PHP-Movic/wiki/Log-format) is expected. For log level, any of following is valid:    
+- `DEBUG`
 - `LOW`
 - `BASE`
 - `INFO`
