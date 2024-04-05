@@ -173,7 +173,7 @@ Parameters:
 - `<path>`: Path of request.
 - `<controller>`: Name of controller class.
 
-Assigns `path` of request to `controller`. Path consists only of path to resource(for example: path of URI `https://mydomain.com/user/1258/detail?edit=true&encryptionKey=alpha#name` is `/user/1258/detail`). Path matching is not case sensitive, so path `/user/detail` is the same as `/USER/DETAIL`. Any of `controller` is expected to be class in [configured namespace](#controllernamespace), implement interface `PHPMovic\Controller\Controller` and to be located in directory `/CONTENT/CONTROLLER/`.
+Assigns `path` of request to `controller`. Path consists only of path to resource(for example: path of URI `https://mydomain.com/user/1258/detail?edit=true&encryptionKey=alpha#name` is `/user/1258/detail`). Path matching is not case sensitive, so path `/user/detail` is the same as `/USER/DETAIL`. Any of `controller` is expected to be class in [configured namespace](#contentnamespace), implement interface `PHPMovic\Controller\Controller` and to be located in directory `/CONTENT/CONTROLLER/`.
 Examples of routes:    
 - `/`
 - `/home/dirs/`
