@@ -53,6 +53,13 @@ Parameters:
 
 Sets path to file, which will be sent when there is request for favicon of the application.
 
+## SessionLifetime
+Syntax: `SessionLifetime: <interval>`    
+Parameters:    
+- `<interval>`: Integer.    
+
+Sets life time of session (in seconds). Counter will be reset after every request sent. When there is interval between requests larger than set lifetime, session will be reset.
+
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
 
