@@ -135,6 +135,13 @@ Parameters:
 
 Sets flag, whether logging should be done also to web browsers console. If set to `True`, application will generate `<script>` tags in which logging to console will be performed. Format of log is same as defined in other cases. This setting is also affected by [file log format](https://github.com/byte98/PHP-Movic/wiki/Configuration#LogUseFormat).
 
+## LogSourceLoader
+Syntax: `LogSourceLoader: <flag>`    
+Parameters:    
+- `<flag>`: Boolean (`True` or `False`)
+
+Sets flag, whether source loader of application should also produce logs (`True`) or not (`False`). If set to `True`, source loader will produce logs. Amount of logs produced by source loader could be potentially large and thus reading of logs could be hard. This setting does not affect any warnings or (critical) errors logging of source loader.
+
 # Database configuration
 This part is dedicated to configuration of database. As this file contains database password in plain text, is really important to hide this file from public distribution.
 
