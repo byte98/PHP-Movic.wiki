@@ -46,6 +46,13 @@ Parameters:
 
 Sets path to file, to which application counters will be saved. This file is supposed to be text file. If this file does not exists, new file will be created.
 
+## Favicon
+Syntax: `Favicon: <path>`    
+Parameters:    
+- `<path>`: Path to file.    
+
+Sets path to file, which will be sent when there is request for favicon of the application.
+
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
 
