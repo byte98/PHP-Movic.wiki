@@ -40,7 +40,7 @@ Sets name of namespace, where content can be found. All classes in `/CONTENT` fo
 Note: This setting is case insensitive. So class from example (`HomePageController`) can be also in folder `/CONTENT/controller/homepagecontroller.php` or `/CONTENT/Controller/HomePageController.php`. 
 
 ## Counters
-Syntax: `Counters: <path>`    
+Syntax: `Counters: "<path>"`    
 Parameters:    
 - `<path>`: Path to file.    
 
