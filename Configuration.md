@@ -53,12 +53,37 @@ Parameters:
 
 Sets path to file, which will be sent when there is request for favicon of the application.
 
+# Sessions configuration
+This part of configuration is dedicated to sessions. All following settings should, in world of rainbows and unicorns, enhance security of whole application.
+
 ## SessionLifetime
 Syntax: `SessionLifetime: <interval>`    
 Parameters:    
 - `<interval>`: Integer.    
 
 Sets life time of session (in seconds). Counter will be reset after every request sent. When there is interval between requests larger than set lifetime, session will be reset.
+
+## SessionIP
+Syntax: `SessionIP: <flag>`    
+Parameters:    
+- `<flag>`: Boolean (`True` or `False`).    
+
+Sets flag, whether session is valid for only one IP address (`True`) or not (`False`). If set to `True` and session changes IP address, session is destroyed.
+
+## SessionTimeframe
+Syntax: `SessionTimeframe: <interval>`    
+Parameters:    
+- `<interval>`: Integer (representing seconds).
+
+Sets size of time frame (in seconds), in which requests will be counted.    
+
+## SessionRequests
+Syntax: `SessionRequests: <number>`    
+Parameters:    
+- `<number>`: Integer.
+
+Sets maximal number of requests allowed in [defined time frame](#sessiontimeframe). For example, if there is allowed maximum of 10 requests every 3 seconds, [SessionTimeframe](#sessiontimeframe) should be set to `3` and [SessionRequests](#sessionrequests) to `10`. Every requests after limit is exceeded will be thrown away.
+
 
 # Logging configuration
 Configuration of logging of application. PHP-Movic creates quite good amount of logs. This settings can change behaviour of logs.
