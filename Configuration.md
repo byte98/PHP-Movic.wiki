@@ -1,12 +1,12 @@
 This page describes contents of `CONFIG.YAML` file, which can be found at root directory of PHP-Movic. Generally, there is no order of those settings. So, you can rearrange them in your way.
 
-| Content                                             |
-|-----------------------------------------------------|
-| [1. General configuration](#general-configuration)  |
-| [2. Session configuration](#session-configuration)  |
-| [3. Logging configuration](#logging-configuration)  |
-| [4. Database configuration](#database-configuration)|
-| [5. Routing configuration](#routing-configuration)  |
+| Content                                               |
+|-------------------------------------------------------|
+| [1. General configuration](#general-configuration)    |
+| [2. Sessions configuration](#sessions-configuration)  |
+| [3. Logging configuration](#logging-configuration)    |
+| [4. Database configuration](#database-configuration)  |
+| [5. Routing configuration](#routing-configuration)    |
 
 # General configuration
 This part contains configuration which is general for whole application.
