@@ -277,3 +277,18 @@ StaticRoutes:
     "/static/css": "/STYLES"
 ```  
 This route will be handled by any request in following format: `/static/css/filename.css`, where `filename.css` can be any valid string. This route expects file `filename.css` to be located at `/CONTENT/STYLES/filename.css`.
+
+## Aliases
+Syntax:
+```
+Aliases:
+    "<origin>": "<destination>"
+    "<origin>": "<destination>"
+    "<origin>": "<destination>"
+    ...
+```      
+Parameters:    
+- `<origin>`: Path of request.
+- `<destination>`: Path to which request will be redirected.    
+
+Sets aliases for paths. Any request from `<origin>` will be treated in same way, as request from `<destination>`. Syntax of both `<origin>` and `<destination>` is the same as for normal [routes](#routes).
