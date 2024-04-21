@@ -3,9 +3,10 @@ This page describes contents of `CONFIG.YAML` file, which can be found at root d
 | Content                                             |
 |-----------------------------------------------------|
 | [1. General configuration](#general-configuration)  |
-| [2. Logging configuration](#logging-configuration)  |
-| [3. Database configuration](#database-configuration)|
-| [4. Routing configuration](#routing-configuration)  |
+| [2. Session configuration](#session-configuration)  |
+| [3. Logging configuration](#logging-configuration)  |
+| [4. Database configuration](#database-configuration)|
+| [5. Routing configuration](#routing-configuration)  |
 
 # General configuration
 This part contains configuration which is general for whole application.
